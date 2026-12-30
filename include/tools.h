@@ -7,6 +7,9 @@
 #include "constants.h"
 #include "type.h"
 
+// ----------------------- color -----------------------------
+void set_color(Color color)
+
 // ----------------------- Vec2 -----------------------------
 
 template<typename T>

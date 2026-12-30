@@ -30,9 +30,12 @@ namespace graphical {
     ORANGE,
     YELLOW,
     GREEN,
-    INDIGO,
+    CYAN,
     BLUE,
-    VIOLET
+    PURPLE,
+    BLACK,
+    GREY,
+    WHITE,
   };
 
   enum class ButtonId {

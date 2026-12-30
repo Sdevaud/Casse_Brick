@@ -4,8 +4,8 @@
 #include <vector>
 #include <array>
 
-#include "graph.h"
 #include "games.h"
+#include "graphical.h"
 
 
 
@@ -22,12 +22,17 @@ int main(int argc, char* argv[])
   }
 
   do {
-    std::cout << "Enter the name of the file to read (or 'exit' to quit): \n";
+    std::cout << "Enter the name of the file to read (or 'exit' to quit or t00 for first file): \n";
     std::string filename;
     std::getline(std::cin, filename);
 
     if (filename == "exit") {
       break;
+    }
+
+    else if (filename == "t00") {
+      game.read_data_from_file("./test_txt/t00.txt");
+      break
     }
 
     game.read_data_from_file(filename);
@@ -37,5 +42,6 @@ int main(int argc, char* argv[])
     }
   } while (!game.is_correct_initialisation());
 
+  test_window(argc, argv);
   return 0;
 }

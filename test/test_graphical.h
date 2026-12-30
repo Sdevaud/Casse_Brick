@@ -8,7 +8,7 @@ int test_window(int argc, char* argv[]);
 class DisplayGame : public Gtk::Window {
 
 public:
-  DisplayGame() = default;
+  DisplayGame();
   ~DisplayGame() = default;
 
 private:
